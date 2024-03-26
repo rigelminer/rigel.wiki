@@ -1,4 +1,3 @@
-# IronFish to FishHash auto-switch
 This guide lists the necessary steps to configure a seamless transition
 from `ironfish` mining algorithm to `fishhash` following the IronFish hard fork
 https://fips.ironfish.network/fips/fip-10-hardfork-1.
