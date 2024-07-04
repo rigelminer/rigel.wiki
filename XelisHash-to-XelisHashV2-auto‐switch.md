@@ -1,5 +1,3 @@
-# XelisHash to XelisHashV2 auto-switch
-
 This guide lists the necessary steps to configure a seamless transition
 from `xelishash` mining algorithm to `xelishashv2` following the Xelis hard fork
 https://github.com/xelis-project/xelis-blockchain/releases/tag/v1.13.0.
