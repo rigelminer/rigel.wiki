@@ -12,7 +12,7 @@ Make sure:
     * Vipor
     * K1Pool
     * Kryptex
-    * Herominers
+    * HeroMiners
 * The algorithm you are mining is either `xelishash` or `xelishash+zil`
 * Built-in watchdog is enabled (it is always enabled unless the miner is run with
   `--no-watchdog`)
