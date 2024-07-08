@@ -11,6 +11,7 @@ Make sure:
   writing this guide those are:
     * Vipor
     * K1Pool
+    * Kryptex
 * The algorithm you are mining is either `xelishash` or `xelishash+zil`
 * Built-in watchdog is enabled (it is always enabled unless the miner is run with
   `--no-watchdog`)
